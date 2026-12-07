@@ -1,0 +1,59 @@
+# ---- Input datasets (never commit) ----
+orders.csv
+orders_*.csv
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.json.gz
+data/
+datasets/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+.env/
+.conda/
+.python-version
+
+# ---- Python cache / build artifacts ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# ---- Secrets and credentials ----
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+client_secret*.json
+token*.json
+
+# ---- Temporary / OS / editor files ----
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+tmp/
+temp/
